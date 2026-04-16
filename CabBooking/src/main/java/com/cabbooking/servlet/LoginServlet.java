@@ -30,7 +30,7 @@ public class LoginServlet extends HttpServlet {
             	HttpSession hs=req.getSession();
 				hs.setAttribute("user", user);
             	
-				rd=req.getRequestDispatcher("Home_bookin.jsp");
+				rd=req.getRequestDispatcher("/Home_bookin.jsp");
 				rd.forward(req, res);
             } else {
                 res.getWriter().println("Invalid credentials");
